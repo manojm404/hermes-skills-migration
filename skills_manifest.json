@@ -1,0 +1,1182 @@
+[
+  {
+    "source_folder": "ad-creative",
+    "new_folder": "ad-creative",
+    "display_name": "ad-creative",
+    "description": "When the user wants to generate, iterate, or scale ad creative \u2014 headlines, descriptions, primary text, or full ad variations \u2014 for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad",
+    "tools": [
+      "api",
+      "csv"
+    ]
+  },
+  {
+    "source_folder": "api-shape-explorer",
+    "new_folder": "api-design-agent",
+    "display_name": "Api Design Agent",
+    "description": "Generate multiple radically different interface designs for a module using parallel sub-agents. Use when user wants to design an API, explore interface options, compare module shapes, or mentions \"design it twice\".",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "audience-adaptive-comms",
+    "new_folder": "stakeholder-comms-agent",
+    "display_name": "Stakeholder Comms Agent",
+    "description": "Adapt stakeholder communication to the target audience (CEO, VP, Tech Lead, or Operations), adjusting detail level, language, and focus. Output tailored emails, briefings, or slide outlines. Trigger when a user asks for ",
+    "tools": [
+      "api",
+      "email"
+    ]
+  },
+  {
+    "source_folder": "auto-hypothesis-test",
+    "new_folder": "statistics-testing-agent",
+    "display_name": "Statistics Testing Agent",
+    "description": "Automatically selects and runs the right statistical test for your data \u2014 t-test, ANOVA, chi-square, Mann-Whitney, or others \u2014 and provides plain-language interpretations of the results. Triggered when you ask about grou",
+    "tools": [
+      "api",
+      "bash",
+      "csv",
+      "excel",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "batch-download",
+    "new_folder": "batch-download-agent",
+    "display_name": "Batch Download Agent",
+    "description": ">",
+    "tools": [
+      "api",
+      "browser",
+      "csv",
+      "html",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "brand-name-forge",
+    "new_folder": "brand-naming-agent",
+    "display_name": "Brand Naming Agent",
+    "description": "A systematic brand naming workshop that generates 8 distinct name candidates using classic methods like portmanteau and metaphor, each with meaning, rationale, and domain suggestions. Triggered when a user needs to name ",
+    "tools": [
+      "api",
+      "cron"
+    ]
+  },
+  {
+    "source_folder": "browse",
+    "new_folder": "web-research-agent",
+    "display_name": "Web Research Agent",
+    "description": "Automate browser interactions via CLI commands to navigate web pages, extract data, take screenshots, fill forms, and interact with web apps. Supports remote sessions with CAPTCHA solving and anti-bot stealth for scrapin",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "git",
+      "html",
+      "node"
+    ]
+  },
+  {
+    "source_folder": "campaign-plan",
+    "new_folder": "campaign-planning-agent",
+    "display_name": "Campaign Planning Agent",
+    "description": "Generate a full campaign brief with objectives, audience, messaging, channel strategy, content calendar, and success metrics. Use when planning a product launch, lead-gen push, or awareness campaign, when you need a week",
+    "tools": [
+      "email",
+      "git"
+    ]
+  },
+  {
+    "source_folder": "chart-image",
+    "new_folder": "chart-rendering-agent",
+    "display_name": "Chart Rendering Agent",
+    "description": "Generate publication-quality PNG chart images from data, supporting line, bar, area, candlestick, pie, and heatmap charts. Triggers when the user asks to visualize data, create a graph, plot a time series, or generate a ",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "chart",
+      "json",
+      "node",
+      "svg"
+    ]
+  },
+  {
+    "source_folder": "churn-prevention",
+    "new_folder": "churn-reduction-agent",
+    "display_name": "Churn Reduction Agent",
+    "description": "Reduce voluntary and involuntary churn through cancel flow design, save offers, exit surveys, and dunning sequences. Use when designing or optimizing a cancel flow, building save offers, setting up dunning emails, or red",
+    "tools": [
+      "email",
+      "excel"
+    ]
+  },
+  {
+    "source_folder": "cite-style-converter",
+    "new_folder": "citation-converter-agent",
+    "display_name": "Citation Converter Agent",
+    "description": "Convert academic citations between APA, MLA, IEEE, and Harvard styles with batch processing and format validation. Trigger when users ask to convert, check, or fix their references, mention specific citation styles, or t",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "code-mentor",
+    "new_folder": "coding-tutor-agent",
+    "display_name": "Coding Tutor Agent",
+    "description": "Comprehensive AI programming tutor offering interactive lessons, code reviews, debugging help, algorithm practice, and project guidance for Python and JavaScript. Triggers when users ask to learn a language, debug code, ",
+    "tools": [
+      "git",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "code-to-diagram",
+    "new_folder": "architecture-diagram-agent",
+    "display_name": "Architecture Diagram Agent",
+    "description": "Analyze codebases and automatically generate architecture diagrams, flowcharts, and org charts. Uses AST parsing to map import dependencies for Python, JS/TS, Go, and Java, outputting Mermaid or SVG files. Triggered when",
+    "tools": [
+      "bash",
+      "chart",
+      "git",
+      "json",
+      "node",
+      "python",
+      "svg"
+    ]
+  },
+  {
+    "source_folder": "code-vuln-audit",
+    "new_folder": "security-audit-agent",
+    "display_name": "Security Audit Agent",
+    "description": "Scan code for security issues: dependency vulnerabilities (npm/pip audit), secret leaks (regex and entropy analysis), and OWASP anti-patterns like SQL injection, XSS, or command injection. Use when the user mentions secu",
+    "tools": [
+      "api",
+      "bash",
+      "git",
+      "html",
+      "json",
+      "node",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "content-research-writer",
+    "new_folder": "research-writer-agent",
+    "display_name": "Research Writer Agent",
+    "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort",
+    "tools": [
+      "git"
+    ]
+  },
+  {
+    "source_folder": "conventional-commit-gen",
+    "new_folder": "commit-message-agent",
+    "display_name": "Commit Message Agent",
+    "description": "Analyzes git diff to generate commit messages following the Conventional Commits spec, with automatic scope detection and commit type inference. Trigger when users ask to write or generate a commit message, mention Conve",
+    "tools": [
+      "api",
+      "bash",
+      "git",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "copy-editing",
+    "new_folder": "copy-editor-agent",
+    "display_name": "Copy Editor Agent",
+    "description": "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' 'copy sweep,' ",
+    "tools": []
+  },
+  {
+    "source_folder": "copywriting",
+    "new_folder": "marketing-copywriter-agent",
+    "display_name": "Marketing Copywriter Agent",
+    "description": "When the user wants to write, rewrite, or improve marketing copy for any page \u2014 including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,",
+    "tools": [
+      "email"
+    ]
+  },
+  {
+    "source_folder": "correlation-auditor",
+    "new_folder": "correlation-analysis-agent",
+    "display_name": "Correlation Analysis Agent",
+    "description": "Analyzes correlation matrices (Pearson/Spearman), computes partial correlations to control for confounding variables, and flags potential spurious correlations in your data. Triggered when users ask about relationships b",
+    "tools": [
+      "bash",
+      "csv",
+      "excel",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "cron",
+    "new_folder": "local-automation-agent",
+    "display_name": "Local Automation Agent",
+    "description": "Author and manage recurring, one-time scheduled, or manually triggerable local-conversation automation when the current session exposes a `Cron` external tool. Use when the user wants scheduled local client conversations",
+    "tools": [
+      "api",
+      "bash",
+      "cron",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "cross-examine",
+    "new_folder": "clarification-interviewer-agent",
+    "display_name": "Clarification Interviewer Agent",
+    "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions ",
+    "tools": []
+  },
+  {
+    "source_folder": "cross-platform-adapter",
+    "new_folder": "content-adaptation-agent",
+    "display_name": "Content Adaptation Agent",
+    "description": "Adapts and repurposes content (blog posts, articles, reports, newsletters) for LinkedIn, Twitter/X, WeChat Official Accounts, Zhihu, and Slack \u2014 adjusting tone, length, formatting, and language to match each platform's n",
+    "tools": []
+  },
+  {
+    "source_folder": "cv-tailor",
+    "new_folder": "resume-tailor-agent",
+    "display_name": "Resume Tailor Agent",
+    "description": "Optimize resumes by matching keywords to the job description, rewriting experience with the quantified STAR method, and checking ATS compatibility. Triggered when users ask for resume help, review, or polishing, mention ",
+    "tools": [
+      "excel",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "daily-report",
+    "new_folder": "daily-intelligence-agent",
+    "display_name": "Daily Intelligence Agent",
+    "description": "Generate a professional daily intelligence brief PDF covering global geopolitics, macro policy, industrial supply chains, and tech trends. Use when user needs a comprehensive daily report similar to institutional researc",
+    "tools": [
+      "bash",
+      "browser",
+      "git",
+      "html"
+    ]
+  },
+  {
+    "source_folder": "data-viz-renderer",
+    "new_folder": "data-viz-renderer",
+    "display_name": "data-viz-renderer",
+    "description": "Generate self-contained HTML/SVG infographics from JSON data, including stat cards, bar charts, flow diagrams, and mixed dashboards. Offers 8 color palettes and built-in icons with no external dependencies. Triggered whe",
+    "tools": [
+      "bash",
+      "browser",
+      "chart",
+      "html",
+      "json",
+      "python",
+      "svg"
+    ]
+  },
+  {
+    "source_folder": "database-scout",
+    "new_folder": "database-scout-agent",
+    "display_name": "Database Scout Agent",
+    "description": "Explore SQLite and PostgreSQL databases: list tables, inspect schemas (columns/types/constraints), preview data, generate Mermaid ER diagrams, and run safe read-only queries. Triggered by requests to explore a database, ",
+    "tools": [
+      "api",
+      "bash",
+      "email",
+      "json",
+      "postgresql",
+      "python",
+      "sqlite"
+    ]
+  },
+  {
+    "source_folder": "dataset-quality-audit",
+    "new_folder": "data-quality-auditor-agent",
+    "display_name": "Data Quality Auditor Agent",
+    "description": "Run comprehensive quality checks on tabular data (CSV/Excel/TSV/JSON), detecting missing values, duplicates, outliers, format issues, and type inconsistencies to produce an overall score, grade, and actionable suggestion",
+    "tools": [
+      "bash",
+      "csv",
+      "email",
+      "excel",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "deep-module-refactor",
+    "new_folder": "refactor-engineer-agent",
+    "display_name": "Refactor Engineer Agent",
+    "description": "Explore a codebase to find opportunities for architectural improvement, focusing on making the codebase more testable by deepening shallow modules. Use when user wants to improve architecture, find refactoring opportunit",
+    "tools": [
+      "git"
+    ]
+  },
+  {
+    "source_folder": "deep-research-swarm",
+    "new_folder": "deep-research-agent",
+    "display_name": "Deep Research Agent",
+    "description": ">",
+    "tools": []
+  },
+  {
+    "source_folder": "design-system-builder",
+    "new_folder": "ui-design-system-agent",
+    "display_name": "Ui Design System Agent",
+    "description": "Extract design systems from reference UI images and generate implementation-ready UI design prompts. Use when users provide UI screenshots/mockups and want to create consistent designs, generate design systems, or build ",
+    "tools": [
+      "bash",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "dev-guide-generator",
+    "new_folder": "developer-guide-agent",
+    "display_name": "Developer Guide Agent",
+    "description": "Generates complete technical tutorials from prerequisites and environment setup to core steps, troubleshooting, and a final cheatsheet. Trigger on requests to write a tutorial, create a setup guide, organize steps for be",
+    "tools": [
+      "api",
+      "bash",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "discounted-cashflow-model",
+    "new_folder": "dcf-valuation-agent",
+    "display_name": "Dcf Valuation Agent",
+    "description": "Builds a discounted cash flow (DCF) valuation model, calculating enterprise value, equity value, and per-share price with a growth-rate \u00d7 discount-rate sensitivity analysis matrix. Triggered by requests like 'do a DCF on",
+    "tools": [
+      "bash",
+      "csv",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "docx",
+    "new_folder": "document-processing-agent",
+    "display_name": "Document Processing Agent",
+    "description": "Create, edit, repair, and review Word documents (.docx). Use for docx-js document creation, in-place editing of existing .docx files, comments, tracked changes, and DOCX package validation/auto-repair.",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "node",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "domain-glossary",
+    "new_folder": "domain-glossary-agent",
+    "display_name": "Domain Glossary Agent",
+    "description": "Extract a DDD-style ubiquitous language glossary from the current conversation, flagging ambiguities and proposing canonical terms. Saves to UBIQUITOUS_LANGUAGE.md. Use when user wants to define domain terms, build a glo",
+    "tools": []
+  },
+  {
+    "source_folder": "ecom-listing-copywriter",
+    "new_folder": "ecommerce-listing-agent",
+    "display_name": "Ecommerce Listing Agent",
+    "description": "Writes complete e-commerce product listing copy including titles, selling points, specifications, and FAQs, styled for Taobao, JD.com, or Amazon. Triggered by requests for product copy, titles, detail pages, bullet point",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "email-newsletter-builder",
+    "new_folder": "newsletter-writer-agent",
+    "display_name": "Newsletter Writer Agent",
+    "description": "Generate professional HTML email newsletters compatible with Gmail and Outlook. Creates table-based layouts with inline CSS for reliable rendering. Use it when asked to \\\"build a newsletter,\\\" \\\"create an email template,",
+    "tools": [
+      "bash",
+      "browser",
+      "email",
+      "html",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "email-to-calendar",
+    "new_folder": "email-calendar-agent",
+    "display_name": "Email Calendar Agent",
+    "description": "Extract calendar events and deadlines from emails and create calendar entries. Two modes: monitor your inbox directly, or process emails you forward to a dedicated address. Trigger when a user asks to scan emails for eve",
+    "tools": [
+      "bash",
+      "email",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "equity-research",
+    "new_folder": "equity-research-agent",
+    "display_name": "Equity Research Agent",
+    "description": "Analyze companies and generate investment research for Chinese A-shares, HK stocks, and US stocks. Two output modes:(1) Tear Sheet \u2014 concise 3-5 page PDF. (2) Equity Report \u2014 in-depth \u226525 page PDF with financial model. T",
+    "tools": [
+      "api",
+      "excel"
+    ]
+  },
+  {
+    "source_folder": "fast-browser-use",
+    "new_folder": "browser-automation-agent",
+    "display_name": "Browser Automation Agent",
+    "description": "Fastest browser automation with anti-bot bypass and DOM extraction. Navigate pages, capture screenshots, manage sessions, and harvest data from infinite scroll via Chrome DevTools Protocol. Runs 10x faster than Puppeteer",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "git",
+      "html",
+      "json",
+      "node"
+    ]
+  },
+  {
+    "source_folder": "financial-ratio-toolkit",
+    "new_folder": "financial-ratio-agent",
+    "display_name": "Financial Ratio Agent",
+    "description": "Analyzes company fundamentals by computing 20+ financial ratios (profitability, solvency, liquidity, efficiency, and growth) and DuPont Analysis from user-provided financial statements. Triggered by requests for financia",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "financial-statement-analyzer",
+    "new_folder": "financial-statement-agent",
+    "display_name": "Financial Statement Agent",
+    "description": "Analyzes income statement, balance sheet, and cash flow statement data to generate YoY/QoQ trend analysis and flag anomalies like AR surges or cash flow divergence. Trigger when users ask to analyze financials, compare Y",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "fund-risk-compare",
+    "new_folder": "fund-risk-agent",
+    "display_name": "Fund Risk Agent",
+    "description": "Compare multiple ETFs using NAV CSV data, generating key risk-return metrics like annualized return, max drawdown, Sharpe ratio, and a correlation matrix. Triggered when users ask to compare ETFs or funds, calculate perf",
+    "tools": [
+      "bash",
+      "csv",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "gantt-planner",
+    "new_folder": "project-planning-agent",
+    "display_name": "Project Planning Agent",
+    "description": "Generate interactive HTML Gantt charts with Critical Path Method (CPM) analysis from task lists and dependencies, highlighting the critical path and calculating float times. Use when the user asks to create a Gantt chart",
+    "tools": [
+      "api",
+      "bash",
+      "chart",
+      "html",
+      "json",
+      "python",
+      "svg"
+    ]
+  },
+  {
+    "source_folder": "general-writing",
+    "new_folder": "general-writing-agent",
+    "display_name": "General Writing Agent",
+    "description": ">",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "gitlab-cli-skills",
+    "new_folder": "gitlab-workflow-agent",
+    "display_name": "Gitlab Workflow Agent",
+    "description": "GitLab personal access token with 'api' scope. Used by automation scripts (e.g. post-inline-comment.py) to post MR comments via the REST API. If not set, scripts fall back to reading the token from glab CLI config (~/.co",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "cron",
+      "git",
+      "json",
+      "mcp"
+    ]
+  },
+  {
+    "source_folder": "html-mailer-builder",
+    "new_folder": "html-email-builder-agent",
+    "display_name": "Html Email Builder Agent",
+    "description": "Generate professional HTML email templates compatible with Gmail, Outlook, and Apple Mail, using table layouts and inline CSS for responsive design. Triggered by requests for welcome emails, promotional campaigns, passwo",
+    "tools": [
+      "bash",
+      "browser",
+      "email",
+      "html",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "http-load-profiler",
+    "new_folder": "load-testing-agent",
+    "display_name": "Load Testing Agent",
+    "description": "Run stepped HTTP load tests with ab/wrk, ramping concurrency levels to collect p50/p90/p99 latency, detect performance inflection points, and recommend optimal concurrency. Triggered by requests like 'load test this URL'",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "humanizer",
+    "new_folder": "style-humanizer-agent",
+    "display_name": "Style Humanizer Agent",
+    "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Based on Wikipedia's comprehensive 'Signs of AI writing' guide. Detects and fixes patter",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "humanizer-zh",
+    "new_folder": "style-humanizer-agent-zh",
+    "display_name": "Style Humanizer Agent Zh",
+    "description": "|",
+    "tools": []
+  },
+  {
+    "source_folder": "imap-smtp-email",
+    "new_folder": "email-delivery-agent",
+    "display_name": "Email Delivery Agent",
+    "description": "Manage email through IMAP and SMTP: read and search inboxes, check for new messages, fetch content, mark as read/unread, and send emails with attachments. Works with Gmail, Outlook, 163.com, and other standard servers. T",
+    "tools": [
+      "bash",
+      "email",
+      "git",
+      "html",
+      "node"
+    ]
+  },
+  {
+    "source_folder": "incident-review-guide",
+    "new_folder": "incident-review-agent",
+    "display_name": "Incident Review Agent",
+    "description": "Blameless postmortem and incident review writing tool based on SRE best practices. Produces structured incident reports with timelines, root cause analysis (5 Whys), action items, and lessons learned. Trigger when users ",
+    "tools": [
+      "api",
+      "bash",
+      "cron",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "investor-pitch-planner",
+    "new_folder": "pitch-deck-agent",
+    "display_name": "Pitch Deck Agent",
+    "description": "Generate a structured fundraising pitch deck outline covering Problem, Solution, Market, Business Model, Team, and The Ask, with data visualization suggestions. Trigger when users mention pitch decks, fundraising, invest",
+    "tools": [
+      "chart"
+    ]
+  },
+  {
+    "source_folder": "keynote-composer",
+    "new_folder": "presentation-composer-agent",
+    "display_name": "Presentation Composer Agent",
+    "description": "Generates professional speech drafts for product launches, galas, TED-style talks, and more using the Rhetorical Triangle framework, with auto-annotated pause/tone/pace cues and delivery time estimates. Trigger when user",
+    "tools": []
+  },
+  {
+    "source_folder": "kimi-data-tools-v2",
+    "new_folder": "data-tools-agent",
+    "display_name": "Data Tools Agent",
+    "description": "Use Daimon's built-in Kimi data tools for current web search, URL fetching, and stock finance data. Use when a task needs kimi_search_v2, kimi_fetch_v2, or kimi_finance_v2, especially in bundle or no-OpenClaw environment",
+    "tools": [
+      "api",
+      "csv",
+      "json",
+      "mcp"
+    ]
+  },
+  {
+    "source_folder": "kimi-find-skills",
+    "new_folder": "skill-discovery-agent",
+    "display_name": "Skill Discovery Agent",
+    "description": "Search and discover skills for the agent. Use when the user expresses intent to find a skill, search for a skill, or needs a skill to solve a specific problem. Triggers on phrases like \"find skill\", \"search skill\", \"look",
+    "tools": [
+      "bash",
+      "browser",
+      "git"
+    ]
+  },
+  {
+    "source_folder": "kimi-webbridge",
+    "new_folder": "webbridge-agent",
+    "display_name": "Webbridge Agent",
+    "description": "|",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "legal-risk-assessment",
+    "new_folder": "legal-risk-agent",
+    "display_name": "Legal Risk Agent",
+    "description": "Assess and classify legal risks using a severity-by-likelihood framework with escalation criteria. Use when evaluating contract risk, assessing deal exposure, classifying issues by severity, or determining whether a matt",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "localization-toolkit",
+    "new_folder": "localization-toolkit",
+    "display_name": "localization-toolkit",
+    "description": "This skill should be used when setting up, auditing, or enforcing internationalization/localization in UI codebases (React/TS, i18next or similar, JSON locales), including installing/configuring the i18n framework, repla",
+    "tools": [
+      "api",
+      "bash",
+      "json",
+      "mcp",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "longread",
+    "new_folder": "longread",
+    "display_name": "longread",
+    "description": ">",
+    "tools": [
+      "bash",
+      "csv",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "market-chart",
+    "new_folder": "market-chart-agent",
+    "display_name": "Market Chart Agent",
+    "description": "Analyze market data and produce clear chart-oriented summaries for trends, comparisons, and performance review.",
+    "tools": [
+      "chart",
+      "csv",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "md-to-pdf",
+    "new_folder": "md-to-pdf",
+    "display_name": "md-to-pdf",
+    "description": "Convert Markdown documents to PDF format. Use when the user needs to transform .md files into .pdf, including documentation export, report generation, or document sharing. Supports multiple conversion methods from simple",
+    "tools": [
+      "bash",
+      "html",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "okr-strategist",
+    "new_folder": "okr-strategist",
+    "display_name": "okr-strategist",
+    "description": "OKR drafting, breakdown, and retrospective coach that helps users craft high-quality objectives and key results, decompose goals into actionable layers, and conduct periodic reviews. Use when the user mentions OKR, goal ",
+    "tools": []
+  },
+  {
+    "source_folder": "paper-writing",
+    "new_folder": "paper-writing",
+    "display_name": "paper-writing",
+    "description": ">",
+    "tools": []
+  },
+  {
+    "source_folder": "pdf",
+    "new_folder": "pdf-processing-agent",
+    "display_name": "Pdf Processing Agent",
+    "description": "Create and process PDF files. Creation covers reports, papers, and documents with charts, tables, math formulas, and code listings. Processing covers text/table extraction, form filling, and page operations (merge, split",
+    "tools": [
+      "bash",
+      "chart",
+      "html",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "pipeline-blueprint",
+    "new_folder": "pipeline-blueprint",
+    "display_name": "pipeline-blueprint",
+    "description": "Provide CI/CD best practices and pipeline templates for GitHub Actions and GitLab CI, recommending configurations based on project type (frontend, backend, fullstack, library, monorepo, mobile). Trigger when users ask ab",
+    "tools": [
+      "git",
+      "node",
+      "postgresql",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "playwright-scraper-skill",
+    "new_folder": "playwright-scraper-skill",
+    "display_name": "playwright-scraper-skill",
+    "description": "Scrape dynamic and anti-bot protected websites using Playwright, returning page content, titles, and screenshots. Triggers when users ask to fetch, scrape, or extract data from a URL, especially for sites with JavaScript",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "git",
+      "html",
+      "json",
+      "node"
+    ]
+  },
+  {
+    "source_folder": "podcast-episode-writer",
+    "new_folder": "podcast-episode-writer",
+    "display_name": "podcast-episode-writer",
+    "description": "Creates complete, structured podcast scripts with timestamps for intros, segmented topics, transitions, prepared questions, and closing CTAs. Triggered by requests like 'help me write a podcast episode', 'plan my script'",
+    "tools": []
+  },
+  {
+    "source_folder": "pptx",
+    "new_folder": "pptx",
+    "display_name": "pptx",
+    "description": "Exclusive skill for generating PowerPoint/PPT/PPTX presentations. Any request involving creating, generating, producing, designing, or laying out slides or presentations **must** use the domain-specific language provided",
+    "tools": [
+      "bash",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "pptx-swarm",
+    "new_folder": "pptx-swarm",
+    "display_name": "pptx-swarm",
+    "description": "Exclusive skill for generating PowerPoint/PPT/PPTX presentations. Any request involving creating, generating, producing, designing, or laying out slides or presentations **must** use the domain-specific language provided",
+    "tools": [
+      "bash",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "pricing-strategy",
+    "new_folder": "pricing-strategy",
+    "display_name": "pricing-strategy",
+    "description": "Design, optimize, and communicate SaaS pricing \u2014 tier structure, value metrics, pricing pages, and price increase strategy. Use when building a pricing model from scratch, redesigning existing pricing, planning a price i",
+    "tools": [
+      "api",
+      "email"
+    ]
+  },
+  {
+    "source_folder": "process-doc",
+    "new_folder": "process-doc",
+    "display_name": "process-doc",
+    "description": "Document a business process \u2014 flowcharts, RACI, and SOPs. Use when formalizing a process that lives in someone's head, building a RACI to clarify who owns what, writing an SOP for a handoff or audit, or capturing the exc",
+    "tools": [
+      "chart",
+      "git"
+    ]
+  },
+  {
+    "source_folder": "product-spec-writer",
+    "new_folder": "product-spec-writer",
+    "display_name": "product-spec-writer",
+    "description": "Transform one-line product ideas into complete PRD documents with user stories, feature lists, MoSCoW prioritization, and acceptance criteria. Trigger when users ask to 'write a PRD', 'turn this idea into a spec', 'flesh",
+    "tools": [
+      "api",
+      "browser",
+      "email"
+    ]
+  },
+  {
+    "source_folder": "professional-email-composer",
+    "new_folder": "professional-email-composer",
+    "display_name": "professional-email-composer",
+    "description": "Write professional business emails for reminders, follow-ups, declines, thank-yous, apologies, and more, with tone automatically adjusted for the recipient's role and bilingual Chinese-English support. Trigger when users",
+    "tools": [
+      "email"
+    ]
+  },
+  {
+    "source_folder": "project-sizing-guide",
+    "new_folder": "project-sizing-guide",
+    "display_name": "project-sizing-guide",
+    "description": "Software project effort estimation assistant. Outputs three-point estimates (optimistic/most-likely/pessimistic values with confidence intervals), T-shirt sizes, or Function Point Analysis (FPA) counts. Triggered when us",
+    "tools": [
+      "api",
+      "bash",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "r2-upload",
+    "new_folder": "r2-upload",
+    "display_name": "r2-upload",
+    "description": "Upload files to Cloudflare R2, AWS S3, or any S3-compatible storage (like MinIO) and generate secure, time-limited presigned download links with configurable expiration, typically set to 5 minutes. Use when the user need",
+    "tools": [
+      "api",
+      "bash",
+      "mcp"
+    ]
+  },
+  {
+    "source_folder": "report-writing",
+    "new_folder": "report-writing",
+    "display_name": "report-writing",
+    "description": ">",
+    "tools": []
+  },
+  {
+    "source_folder": "saas-metrics-coach",
+    "new_folder": "saas-metrics-coach",
+    "display_name": "saas-metrics-coach",
+    "description": "SaaS financial health advisor. Use when a user shares revenue or customer numbers, or mentions ARR, MRR, churn, LTV, CAC, NRR, or asks how their SaaS business is doing.",
+    "tools": [
+      "bash",
+      "excel",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "scholarly-writing-refiner",
+    "new_folder": "scholarly-writing-refiner",
+    "display_name": "scholarly-writing-refiner",
+    "description": "Polishes academic English paragraph by paragraph, reviewing grammar, word choice, voice, coherence, and sentence structure. Outputs revision suggestions alongside polished text. Triggered by phrases like 'polish this par",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "scientific-problem-selection",
+    "new_folder": "scientific-problem-selection",
+    "display_name": "scientific-problem-selection",
+    "description": "This skill should be used when scientists need help with research problem selection, project ideation, troubleshooting stuck projects, or strategic scientific decisions. Use this skill when users ask to pitch a new resea",
+    "tools": []
+  },
+  {
+    "source_folder": "seaborn-visualization",
+    "new_folder": "seaborn-visualization",
+    "display_name": "seaborn-visualization",
+    "description": "charting, plotting, graphing, visualization, seaborn, matplotlib, pandas reports, Chinese chart labels, and data-viz code in Daimon's managed Python runtime. Covers both interactive (PythonRun, when the user is waiting) ",
+    "tools": [
+      "chart",
+      "cron",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "secure-code-review",
+    "new_folder": "secure-code-review",
+    "display_name": "secure-code-review",
+    "description": "Systematically reviews code for SQL injection, XSS, SSRF, broken access control, cryptographic failures, and other common OWASP Top 10 vulnerabilities, providing vulnerable code examples and ready-to-use remediation guid",
+    "tools": [
+      "api",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "seo-audit",
+    "new_folder": "seo-audit",
+    "display_name": "seo-audit",
+    "description": "When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions \"SEO audit,\" \"technical SEO,\" \"why am I not ranking,\" \"SEO issues,\" \"on-page SEO,\" \"meta tags review,\" \"SEO heal",
+    "tools": [
+      "browser",
+      "html",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "seo-content-writer",
+    "new_folder": "seo-content-writer",
+    "display_name": "seo-content-writer",
+    "description": "Creates keyword-optimized SEO content like blog posts, articles, product descriptions, and landing pages, using a 12-step workflow that includes title optimization, meta descriptions, header hierarchy, and a full CORE-EE",
+    "tools": [
+      "mcp"
+    ]
+  },
+  {
+    "source_folder": "skill-creator",
+    "new_folder": "skill-creator",
+    "display_name": "skill-creator",
+    "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Kimi's capabilities with specialized knowledge, workflows, or tool integrati",
+    "tools": [
+      "api",
+      "bash",
+      "html",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "sprint-plan-builder",
+    "new_folder": "sprint-plan-builder",
+    "display_name": "sprint-plan-builder",
+    "description": "Agile Sprint planning assistant that builds actionable plans by selecting scope based on team capacity and historical velocity, breaking down stories into estimated tasks, analyzing dependencies, and balancing workloads.",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "sql-insight",
+    "new_folder": "sql-insight",
+    "display_name": "sql-insight",
+    "description": "Translate natural language to SQL, optimize query performance, and interpret EXPLAIN plans for SQLite and PostgreSQL. Triggered when users ask to convert questions into SQL, improve slow queries, tune indexes, analyze ex",
+    "tools": [
+      "bash",
+      "email",
+      "json",
+      "postgresql",
+      "python",
+      "sqlite"
+    ]
+  },
+  {
+    "source_folder": "stock-assistant",
+    "new_folder": "stock-assistant",
+    "display_name": "stock-assistant",
+    "description": "|",
+    "tools": [
+      "api",
+      "bash",
+      "cron",
+      "html",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "stock-signal-analyzer",
+    "new_folder": "stock-signal-analyzer",
+    "display_name": "stock-signal-analyzer",
+    "description": "Analyzes OHLCV data to compute 15+ technical indicators (including MA, MACD, RSI, Bollinger Bands, KDJ) and generates a bullish/bearish signal summary with an overall assessment. Triggered when users request technical an",
+    "tools": [
+      "bash",
+      "csv",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "story-map-builder",
+    "new_folder": "story-map-builder",
+    "display_name": "story-map-builder",
+    "description": "Generates an interactive HTML user story map visualizing product requirements in an Epic \u2192 Feature \u2192 Story structure, with MoSCoW priority tagging and Release swimlane grouping. Trigger when the user mentions story mappi",
+    "tools": [
+      "bash",
+      "browser",
+      "email",
+      "html",
+      "json",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "structured-minutes",
+    "new_folder": "structured-minutes",
+    "display_name": "structured-minutes",
+    "description": "Transforms raw meeting materials (transcripts, notes, chat logs) into structured minutes by automatically extracting agenda topics, discussion highlights, decisions, and action items with owners and deadlines. Use when a",
+    "tools": [
+      "bash",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "sun-path",
+    "new_folder": "sun-path",
+    "display_name": "sun-path",
+    "description": "Analyzes sunlight and shadows for architectural design, generating sun path diagrams, solar position data, shadow plots, and thermal comfort charts. Triggered by requests about sun position, shadow analysis, annual sun h",
+    "tools": [
+      "bash",
+      "chart",
+      "git",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "support-response-writer",
+    "new_folder": "support-response-writer",
+    "display_name": "support-response-writer",
+    "description": "Generate professional customer support replies for pre-sale, after-sale, complaints, and returns, including emotional de-escalation strategies. Triggered by requests like \\\"help me write a support reply,\\\" \\\"the customer",
+    "tools": [
+      "email"
+    ]
+  },
+  {
+    "source_folder": "swarm-coding",
+    "new_folder": "swarm-coding",
+    "display_name": "swarm-coding",
+    "description": "Coordinate swarm coding work for substantial software tasks, including general repositories and webapps. Use when a task benefits from delegation, parallel implementation, subagents, workers, git worktrees, design-first ",
+    "tools": [
+      "api",
+      "bash",
+      "email",
+      "git",
+      "node"
+    ]
+  },
+  {
+    "source_folder": "terraform-deploy-pitfalls",
+    "new_folder": "terraform-deploy-pitfalls",
+    "display_name": "terraform-deploy-pitfalls",
+    "description": "Operational traps for Terraform provisioners, multi-environment isolation, and zero-to-deployment reliability. Covers provisioner timing races, SSH connection conflicts, DNS record duplication, volume permissions, databa",
+    "tools": [
+      "api",
+      "bash",
+      "email",
+      "git",
+      "json",
+      "node",
+      "postgresql"
+    ]
+  },
+  {
+    "source_folder": "test-driven-dev",
+    "new_folder": "test-driven-dev",
+    "display_name": "test-driven-dev",
+    "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development.",
+    "tools": [
+      "api"
+    ]
+  },
+  {
+    "source_folder": "test-suite-architect",
+    "new_folder": "test-suite-architect",
+    "display_name": "test-suite-architect",
+    "description": "This skill should be used when establishing comprehensive QA testing processes for any software project. Use when creating test strategies, writing test cases following Google Testing Standards, executing test plans, tra",
+    "tools": [
+      "api",
+      "bash",
+      "csv",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "theme-factory",
+    "new_folder": "theme-factory",
+    "display_name": "theme-factory",
+    "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creatin",
+    "tools": [
+      "git",
+      "html"
+    ]
+  },
+  {
+    "source_folder": "timeline-builder",
+    "new_folder": "timeline-builder",
+    "display_name": "timeline-builder",
+    "description": "Generate beautiful interactive timeline HTML pages from JSON data, with vertical, horizontal, or dual-side layouts, collapsible details, and custom colors. Ideal for project milestones, company histories, or resumes. Tri",
+    "tools": [
+      "bash",
+      "browser",
+      "html",
+      "json",
+      "node",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "tos-clause-scanner",
+    "new_folder": "tos-clause-scanner",
+    "display_name": "tos-clause-scanner",
+    "description": "Audit Terms of Service, user agreements, and privacy policies for consumer risks, producing a structured report that flags unfair clauses, data traps, and liability issues. Trigger when a user asks to review, audit, or a",
+    "tools": [
+      "email"
+    ]
+  },
+  {
+    "source_folder": "translation-craft",
+    "new_folder": "translation-craft",
+    "display_name": "translation-craft",
+    "description": "Delivers professional Chinese-English translation across academic, business, technical, and legal domains, adhering to the Faithfulness-Expressiveness-Elegance framework with rigorous quality checks. Triggered by transla",
+    "tools": []
+  },
+  {
+    "source_folder": "value-investing-scorecard",
+    "new_folder": "value-investing-scorecard",
+    "display_name": "value-investing-scorecard",
+    "description": "Buffett/Graham value investing scorecard \u2014 evaluates a company across 20 criteria in four dimensions (moat, management, financials, valuation) for a 0-100 score. Triggered when users request a value-investing analysis, f",
+    "tools": [
+      "api",
+      "excel"
+    ]
+  },
+  {
+    "source_folder": "video-quality-diff",
+    "new_folder": "video-quality-diff",
+    "display_name": "video-quality-diff",
+    "description": "This skill should be used when comparing two videos to analyze compression results or quality differences. Generates interactive HTML reports with quality metrics (PSNR, SSIM) and frame-by-frame visual comparisons. Trigg",
+    "tools": [
+      "bash",
+      "html",
+      "python"
+    ]
+  },
+  {
+    "source_folder": "weighted-scorer",
+    "new_folder": "weighted-scorer",
+    "display_name": "weighted-scorer",
+    "description": "Builds weighted scoring decision matrices for technology selection, vendor evaluation, and multi-criteria option comparisons. Guides you through defining criteria, assigning weights, scoring options, and validating resul",
+    "tools": [
+      "api",
+      "git",
+      "postgresql"
+    ]
+  },
+  {
+    "source_folder": "whatsapp-integration",
+    "new_folder": "whatsapp-integration",
+    "display_name": "whatsapp-integration",
+    "description": "WhatsApp integration for sending messages, managing contacts, and interacting with chats and groups. Use when the user wants to send a WhatsApp message, check a contact, read a chat, or perform any other action related t",
+    "tools": [
+      "api",
+      "bash",
+      "browser",
+      "email",
+      "git",
+      "json"
+    ]
+  },
+  {
+    "source_folder": "work-recap-writer",
+    "new_folder": "work-recap-writer",
+    "display_name": "work-recap-writer",
+    "description": "Turn scattered work notes and git logs into structured weekly or monthly reports in data-driven, narrative, or OKR-aligned styles. Triggered when the user mentions a weekly report, monthly report, work summary, sprint su",
+    "tools": [
+      "bash",
+      "git"
+    ]
+  },
+  {
+    "source_folder": "x-thread-crafter",
+    "new_folder": "x-thread-crafter",
+    "display_name": "x-thread-crafter",
+    "description": "Craft engaging Twitter/X threads from long-form content, with \u2264280-character tweets, a compelling hook opener, and a clear CTA closing. Triggered when users provide articles, blog posts, or essays and ask to \\\"make this ",
+    "tools": []
+  },
+  {
+    "source_folder": "xlsx",
+    "new_folder": "spreadsheet-processing-agent",
+    "display_name": "Spreadsheet Processing Agent",
+    "description": "Create and analyze Excel spreadsheets (.xlsx/.csv). Supports formula-driven analysis, charts, conditional formatting, styled reports, and financial modeling (three-statement models, DCF, comps analysis). Use when the use",
+    "tools": [
+      "api",
+      "chart",
+      "csv",
+      "excel",
+      "python"
+    ]
+  }
+]

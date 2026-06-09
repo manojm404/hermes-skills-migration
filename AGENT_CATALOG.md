@@ -1,0 +1,120 @@
+# Agent Catalog
+
+Clear, role-based agent names for quick user recognition.
+
+## Naming pattern
+
+- `<role>-<specialty>-agent`
+- Use descriptive role words users understand immediately.
+- Avoid source-system names like `kimi-*`.
+- Avoid vague utility names unless the folder is truly utility-only.
+
+## Agents
+
+- `ad-creative` — ad-creative
+- `api-design-agent` — Api Design Agent
+- `architecture-diagram-agent` — Architecture Diagram Agent
+- `batch-download-agent` — Batch Download Agent
+- `brand-naming-agent` — Brand Naming Agent
+- `browser-automation-agent` — Browser Automation Agent
+- `campaign-planning-agent` — Campaign Planning Agent
+- `chart-rendering-agent` — Chart Rendering Agent
+- `churn-reduction-agent` — Churn Reduction Agent
+- `citation-converter-agent` — Citation Converter Agent
+- `clarification-interviewer-agent` — Clarification Interviewer Agent
+- `coding-tutor-agent` — Coding Tutor Agent
+- `commit-message-agent` — Commit Message Agent
+- `content-adaptation-agent` — Content Adaptation Agent
+- `copy-editor-agent` — Copy Editor Agent
+- `correlation-analysis-agent` — Correlation Analysis Agent
+- `daily-intelligence-agent` — Daily Intelligence Agent
+- `data-quality-auditor-agent` — Data Quality Auditor Agent
+- `data-tools-agent` — Data Tools Agent
+- `data-viz-renderer` — data-viz-renderer
+- `database-scout-agent` — Database Scout Agent
+- `dcf-valuation-agent` — Dcf Valuation Agent
+- `deep-research-agent` — Deep Research Agent
+- `developer-guide-agent` — Developer Guide Agent
+- `document-processing-agent` — Document Processing Agent
+- `domain-glossary-agent` — Domain Glossary Agent
+- `ecommerce-listing-agent` — Ecommerce Listing Agent
+- `email-calendar-agent` — Email Calendar Agent
+- `email-delivery-agent` — Email Delivery Agent
+- `equity-research-agent` — Equity Research Agent
+- `financial-ratio-agent` — Financial Ratio Agent
+- `financial-statement-agent` — Financial Statement Agent
+- `fund-risk-agent` — Fund Risk Agent
+- `general-writing-agent` — General Writing Agent
+- `gitlab-workflow-agent` — Gitlab Workflow Agent
+- `html-email-builder-agent` — Html Email Builder Agent
+- `incident-review-agent` — Incident Review Agent
+- `legal-risk-agent` — Legal Risk Agent
+- `load-testing-agent` — Load Testing Agent
+- `local-automation-agent` — Local Automation Agent
+- `localization-toolkit` — localization-toolkit
+- `longread` — longread
+- `market-chart-agent` — Market Chart Agent
+- `marketing-copywriter-agent` — Marketing Copywriter Agent
+- `md-to-pdf` — md-to-pdf
+- `newsletter-writer-agent` — Newsletter Writer Agent
+- `okr-strategist` — okr-strategist
+- `paper-writing` — paper-writing
+- `pdf-processing-agent` — Pdf Processing Agent
+- `pipeline-blueprint` — pipeline-blueprint
+- `pitch-deck-agent` — Pitch Deck Agent
+- `playwright-scraper-skill` — playwright-scraper-skill
+- `podcast-episode-writer` — podcast-episode-writer
+- `pptx` — pptx
+- `pptx-swarm` — pptx-swarm
+- `presentation-composer-agent` — Presentation Composer Agent
+- `pricing-strategy` — pricing-strategy
+- `process-doc` — process-doc
+- `product-spec-writer` — product-spec-writer
+- `professional-email-composer` — professional-email-composer
+- `project-planning-agent` — Project Planning Agent
+- `project-sizing-guide` — project-sizing-guide
+- `r2-upload` — r2-upload
+- `refactor-engineer-agent` — Refactor Engineer Agent
+- `report-writing` — report-writing
+- `research-writer-agent` — Research Writer Agent
+- `resume-tailor-agent` — Resume Tailor Agent
+- `saas-metrics-coach` — saas-metrics-coach
+- `scholarly-writing-refiner` — scholarly-writing-refiner
+- `scientific-problem-selection` — scientific-problem-selection
+- `seaborn-visualization` — seaborn-visualization
+- `secure-code-review` — secure-code-review
+- `security-audit-agent` — Security Audit Agent
+- `seo-audit` — seo-audit
+- `seo-content-writer` — seo-content-writer
+- `skill-creator` — skill-creator
+- `skill-discovery-agent` — Skill Discovery Agent
+- `spreadsheet-processing-agent` — Spreadsheet Processing Agent
+- `sprint-plan-builder` — sprint-plan-builder
+- `sql-insight` — sql-insight
+- `stakeholder-comms-agent` — Stakeholder Comms Agent
+- `statistics-testing-agent` — Statistics Testing Agent
+- `stock-assistant` — stock-assistant
+- `stock-signal-analyzer` — stock-signal-analyzer
+- `story-map-builder` — story-map-builder
+- `structured-minutes` — structured-minutes
+- `style-humanizer-agent` — Style Humanizer Agent
+- `style-humanizer-agent-zh` — Style Humanizer Agent Zh
+- `sun-path` — sun-path
+- `support-response-writer` — support-response-writer
+- `swarm-coding` — swarm-coding
+- `terraform-deploy-pitfalls` — terraform-deploy-pitfalls
+- `test-driven-dev` — test-driven-dev
+- `test-suite-architect` — test-suite-architect
+- `theme-factory` — theme-factory
+- `timeline-builder` — timeline-builder
+- `tos-clause-scanner` — tos-clause-scanner
+- `translation-craft` — translation-craft
+- `ui-design-system-agent` — Ui Design System Agent
+- `value-investing-scorecard` — value-investing-scorecard
+- `video-quality-diff` — video-quality-diff
+- `web-research-agent` — Web Research Agent
+- `webbridge-agent` — Webbridge Agent
+- `weighted-scorer` — weighted-scorer
+- `whatsapp-integration` — whatsapp-integration
+- `work-recap-writer` — work-recap-writer
+- `x-thread-crafter` — x-thread-crafter
